@@ -168,18 +168,21 @@ def gerar_macro(sistema, equilibrio, config_graf, bateria):
         arquivo.write("\n".join(macro_linhas))
 
 
-# sistema_1 = {
-#     "banco_de_dados": "TCHEA4",
-#     "elementos": ["Ti", "V", "Cr", "Nb", "Fe"],
-# }
-
 sistema_1 = {
-    "banco_de_dados": "FEDEMO",
-    "elementos": ["Fe", "Mn"],
+    "banco_de_dados": "TCHEA4",
+    # "elementos": ["Ti", "V", "Cr", "Nb", "Fe"],
+    "elementos": ["Ti", "V", "Cr", "Nb", "Mn"],
+    # "elementos": ["Ti", "V", "Cr", "Nb", "Ni"],
 }
+
+# sistema_1 = {
+#     "banco_de_dados": "FEDEMO",
+#     "elementos": ["Fe", "Mn"],
+# }
 
 equilibrio_1 = {
     "temperatura": (500, "CELSIUS"),
+    # "temperatura": (300, "KELVIN"),
     "pressao": (1, "BAR"),
     "numero_mols": 1,
 }
